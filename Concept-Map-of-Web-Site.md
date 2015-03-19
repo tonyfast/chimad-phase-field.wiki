@@ -1,3 +1,3 @@
 This concept map demonstrates the need for a server to serve the dynamic content from GitHub.
 
-![Concept Map](http://imgur.com/f4vd1ja)
+[CHiMaD -- Phase Field website concept map](http://i.imgur.com/f4vd1ja.jpg?1)
